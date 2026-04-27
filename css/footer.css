@@ -1,0 +1,118 @@
+#contact {
+  background-image: url(../images/עיצוב\ ללא\ שם\ \(new.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  font-size: 2rem;
+  padding: 10vw 0;
+  color: white;
+  display: flex;
+  justify-content: center;
+  background-image: url(../picture/צור\ קשר.jpg);
+  opacity: 0.8;
+
+}
+
+#contactData {
+  box-sizing: border-box;
+  background-color: black;
+  opacity: 0.6;
+  text-align: center;
+  width: 40%;
+  height: 17rem;
+  padding: 10px;
+  margin-left: 3%;
+
+
+}
+
+#contactData p {
+  line-height: 1.5;
+  font-size: 1.2rem;
+}
+
+#contact p a {
+  color: white;
+  text-decoration: none;
+}
+
+iframe {
+  height: 17rem;
+  width: 40%;
+  box-sizing: border-box;
+  margin-right: 3%;
+}
+
+
+footer {
+  background-color: rgb(233, 230, 227);
+  padding: 3vw 30vw;
+  text-align: center;
+  display: flex;
+  flex-basis: auto;
+}
+
+.icons {
+  margin: 2vw;
+  font-size: 1.5rem;
+}
+
+footer a {
+  text-decoration: none;
+  color: black;
+}
+
+.fa-youtube {
+  color: red;
+}
+
+.fa-youtube:hover {
+  opacity: 0.5;
+}
+
+.fa-facebook {
+  color: rgb(59, 88, 154);
+}
+
+.fa-facebook:hover {
+  opacity: 0.5;
+}
+
+.fa-twitter {
+  color: rgb(0, 169, 232);
+}
+
+.fa-twitter:hover {
+  opacity: 0.5;
+}
+
+.fa-instagram:hover {
+  opacity: 0.5;
+}
+
+@media(max-width: 820px) {
+  #contact {
+
+    display: block;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: 100vh;
+  }
+
+  #contactData {
+    width: 100%;
+    margin-left: 2%;
+    margin-right: 2%;
+    flex-basis: 70%;
+  }
+
+  iframe {
+    width: 100%;
+    margin-left: 2%;
+    margin-right: 2%;
+    flex-basis: 70%;
+  }
+
+}

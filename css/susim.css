@@ -1,0 +1,143 @@
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  display: block;
+
+}
+
+h1 {
+  position: absolute;
+  width: 100%;
+  height: 20vw;
+  top: 0;
+  box-sizing: border-box;
+  width: 30%;
+  margin: 7% 35%;
+  padding: 0;
+  color: white;
+  text-decoration: dotted;
+  font-size: 70px;
+
+}
+
+#sec5 {
+  height: 265vh;
+  margin: auto;
+  padding: 10vh 10vw;
+  display: grid;
+  grid-template-rows: 33% 33% 33%;
+  grid-template-columns: 33% 33% 33%;
+  column-gap: 10px;
+  padding: 8%;
+  padding-left: 2%;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #333;
+  color: whitesmoke;
+
+
+}
+
+
+#e,
+#g,
+#d,
+#z,
+#t,
+#m,
+#pu,
+#zh,
+#sh {
+  height: 50vh;
+  width: 80%;
+  border-radius: 50%;
+}
+
+#e:hover {
+  opacity: 0.7;
+}
+
+#g:hover {
+  opacity: 0.7;
+}
+
+#d:hover {
+  opacity: 0.7;
+}
+
+#z:hover {
+  opacity: 0.7;
+}
+
+#t:hover {
+  opacity: 0.7;
+}
+
+#m:hover {
+  opacity: 0.7;
+}
+
+#pu:hover {
+  opacity: 0.7;
+}
+
+#zh:hover {
+  opacity: 0.7;
+}
+
+#sh:hover {
+  opacity: 0.7;
+}
+
+
+
+#zk {
+  width: 100%;
+  height: 80vh;
+  opacity: 0.8;
+
+}
+
+#zur {
+  position: absolute;
+  top: 0;
+  color: white;
+  margin-right: 10%;
+  margin-left: 15%;
+  margin-top: 175%;
+  background-color: #333;
+  opacity: 0.6;
+  width: 35%;
+  height: 50vh;
+  text-align: center;
+  font-size: xx-large;
+}
+
+@media(max-width: 820px) {
+
+  #e,
+  #g,
+  #d,
+  #z,
+  #t,
+  #m,
+  #pu,
+  #zh,
+  #sh {
+    height: 45%;
+    border-radius: 70%;
+    width: 100%;
+  }
+
+  #sec5 {
+    text-align: center;
+    padding: 10%;
+  }
+
+
+}

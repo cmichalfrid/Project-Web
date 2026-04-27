@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  direction: rtl;
+}
+
+#head {
+  z-index: 10;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+ul {
+  line-height: 3vw;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  display: grid;
+  grid-template-columns: 20% 20% 20% 20% 20%;
+  opacity: 0.7;
+}
+
+li {
+
+  width: 100%;
+  margin: 0;
+}
+
+a {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  font-size: 1.5rem;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+li:hover {
+  background-color: #111;
+}
+
+#tafrit {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: auto;
+  font-size: 1.5rem;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+#tafrit:hover #tafrit1 {
+  display: block;
+}
+
+#tafrit1 {
+  position: absolute;
+  display: none;
+  background-color: #333;
+  opacity: 0.7;
+  cursor: pointer;
+}
